@@ -1,0 +1,6 @@
+ultralytics==8.4.177
+opencv-python==4.11.0.86
+numpy==1.26.4
+matplotlib==3.9.4
+lap==0.5.14
+psutil

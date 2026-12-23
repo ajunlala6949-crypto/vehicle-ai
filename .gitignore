@@ -1,0 +1,28 @@
+# Python / 환경
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# 데이터셋 (용량이 큼)
+datasets/
+
+# 미디어 파일
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# 모델 가중치 (ultralytics가 자동으로 내려받음)
+*.pt
+
+# 프레임 추출 결과 폴더
+results/week03_frames/
+results/week03_yolo/

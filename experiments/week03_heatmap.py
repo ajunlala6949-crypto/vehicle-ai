@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 y, x = np.ogrid[:96, :128]   # 세로 96칸, 가로 128칸짜리 지도
 cx, cy = 64, 48              # 중심: 가로 64, 세로 48
-sigma = 16                # 밝기가 퍼지는 정도
+sigma = 8               # 밝기가 퍼지는 정도
 
 heatmap = np.exp(-((x - cx)**2 + (y - cy)**2) / (2 * sigma**2))
 
